@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* Eye-safe, high-contrast dark theme mode overrides */
+.dark {
+  background-color: #020617 !important;
+  color: #f8fafc !important;
+}
+
+/* Sidebar navigation element styles */
+.dark .bg-slate-900 {
+  background-color: #0f172a !important;
+}
+
+/* Base Card & Overlays background replacements */
+.dark .bg-white {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-slate-50 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+/* Account Operator Status badge background */
+.dark .bg-slate-800\/80 {
+  background-color: rgba(30, 41, 59, 0.8) !important;
+}
+
+/* Alert Boxes and Highlight Frames */
+.dark .bg-blue-50 {
+  background-color: #1e1b4b !important;
+  border-color: #312e81 !important;
+}
+
+.dark .text-blue-600 {
+  color: #38bdf8 !important;
+}
+
+.dark .text-blue-700 {
+  color: #7dd3fc !important;
+}
+
+.dark .bg-red-50 {
+  background-color: #450a0a !important;
+  border-color: #7f1d1d !important;
+}
+
+.dark .text-red-600,
+.dark .text-red-700 {
+  color: #fca5a5 !important;
+}
+
+/* Border lines and Dividers */
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-300 {
+  border-color: #1e293b !important;
+}
+
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-y > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+/* Text elements */
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-850 {
+  color: #f8fafc !important;
+}
+
+.dark .text-slate-700,
+.dark .text-slate-705,
+.dark .text-slate-600,
+.dark .text-slate-550 {
+  color: #e2e8f0 !important;
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+/* Form variables, selects and inputs */
+.dark input[type="text"],
+.dark input[type="number"],
+.dark input[type="date"],
+.dark select,
+.dark textarea {
+  background-color: #0d1527 !important;
+  border-color: #334155 !important;
+  color: #ffffff !important;
+}
+
+.dark option {
+  background-color: #0f172a !important;
+  color: #ffffff !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #475569 !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #3b82f6 !important;
+  outline: none;
+}
+
+/* Override recharts tooltips to blend seamlessly inside dark container */
+.dark .recharts-default-tooltip {
+  background-color: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 8px !important;
+}
+
+.dark .recharts-tooltip-label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.dark .recharts-tooltip-item {
+  color: #e2e8f0 !important;
+}
+
+/* Grids and Axes for high-contrast viewing */
+.dark .recharts-cartesian-grid line {
+  stroke: #1e293b !important;
+  opacity: 0.8;
+}
+
+.dark .recharts-text {
+  fill: #94a3b8 !important;
+}
+
+/* Code and block snippets */
+.dark code {
+  background-color: #1e293b !important;
+  color: #cbd5e1 !important;
+  border-color: #334155 !important;
+}
+
+/* Table elements */
+.dark table {
+  background-color: #0f172a !important;
+}
+
+.dark tr:hover {
+  background-color: rgba(30, 41, 59, 0.4) !important;
+}
+
+/* Hide scrollbars but keep custom touch-scrolling functional */
+.scroller-hidden::-webkit-scrollbar {
+  display: none !important;
+}
+.scroller-hidden {
+  -ms-overflow-style: none !important; /* IE and Edge */
+  scrollbar-width: none !important; /* Firefox */
+}
+

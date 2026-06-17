@@ -1,0 +1,6 @@
+{
+  "name": "My Accountant",
+  "description": "An interactive dashboard visualizing personal income, expenses, and cash flow, directly synchronized with Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
